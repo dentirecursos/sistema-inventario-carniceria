@@ -65,3 +65,4 @@ public class Main {
         }
     }
 }
+// Punto de entrada del sistema de inventarios.
