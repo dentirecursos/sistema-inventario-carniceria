@@ -39,6 +39,8 @@ public class Main {
     public static void main(String[] args){
         cargarEjemplos();
         System.out.println("SISTEMA DE GESTION DE INVENTARIOS - CARNICERIA");
+        System.out.println("Control de existencias, ventas y caducidad.");
+        System.out.println("Todos los precios estan expresados en MXN.");
         System.out.println("Inventario inicial con datos ficticios.");
         while(true){
             System.out.println("\n1. Registrar producto\n2. Consultar inventario\n3. Buscar producto\n4. Entrada de mercancia\n5. Registrar venta\n6. Eliminar producto\n7. Bajo stock (5 kg o menos)\n8. Caducados o proximos a caducar (7 dias)\n9. Valor total\n10. Salir");
